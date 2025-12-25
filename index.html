@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Мурся — Мой Кот</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div id="effect-layer"></div> <div class="level-badge">Уровень: <span id="level">1</span></div>
+        
+        <div class="cat-container">
+            <canvas id="catCanvas" width="250" height="250"></canvas>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">🍗 Сытость: <span id="food">80</span>%</div>
+            <div class="stat-item">😴 Энергия: <span id="energy">70</span>%</div>
+            <div class="stat-item">😺 Настроение: <span id="mood">90</span>%</div>
+            <div class="stat-item">💖 Любовь: <span id="affection">0</span>%</div>
+        </div>
+
+        <div class="actions">
+            <button onclick="feed()">Покормить</button>
+            <button onclick="play()">Поиграть</button>
+            <button onclick="sleepAction()">Спать</button>
+            <button onclick="pet(event)">Погладить</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
